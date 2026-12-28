@@ -23,8 +23,8 @@ button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var
 
 <style>
 header{padding:14px max(5vw,16px) 30px}nav{display:flex;flex-wrap:wrap;gap:0 22px;margin-bottom:26px}nav a{color:inherit;text-decoration:none;font-size:15px;padding:10px 0}nav a:hover{text-decoration:underline}
-.top{display:flex;justify-content:space-between;align-items:end;gap:28px}h1{font-size:clamp(38px,5.4vw,52px);margin-bottom:12px}.top img{width:150px;height:180px;object-fit:cover;flex:none}
-#wire{display:block;width:100%;height:clamp(230px,40vh,400px);background:linear-gradient(90deg,var(--red),var(--blue))}
+.top{display:flex;justify-content:space-between;align-items:center;gap:28px}h1{font-size:clamp(38px,5.4vw,52px);margin-bottom:12px}.top img{width:260px;height:312px;object-fit:cover;flex:none}@media(max-width:600px){.top{flex-direction:column-reverse;align-items:start}.top img{width:220px;height:264px}}
+#wire{display:block;width:100%;height:clamp(110px,16vh,150px);background:linear-gradient(90deg,var(--red),var(--blue))}
 .cap{padding:14px max(5vw,16px) 0}.cap .in{display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;justify-content:space-between}.cap p{font-size:15px}
 </style>
 <header id="home"><div class="in">
@@ -183,7 +183,7 @@ const say={0:'With no applied field the domain wall sits still. Arrows show the 
 const mix=(a,b,t)=>a.map((v,i)=>Math.round(v+(b[i]-v)*t)),R=[201,47,37],B=[29,71,173],Y=[255,205,60];
 const draw=()=>{const d=Math.max(26,W*.045),x0=X*W,st=4;
 for(let x=0;x<W;x+=st){const u=(x-x0)/d,m=-Math.tanh(u),s=1/Math.cosh(u);g.fillStyle=`rgb(${mix(mix(B,R,(m+1)/2),Y,s*s*.85)})`;g.fillRect(x,0,st+1,H)}
-const rows=5,gy=H/rows,gx=W/Math.max(9,Math.round(W/62)),L=Math.min(gx,gy)*.36;g.lineWidth=Math.max(2.5,L*.13);g.lineCap=g.lineJoin='round';
+const rows=Math.max(2,Math.round(H/45)),gy=H/rows,gx=W/Math.max(9,Math.round(W/62)),L=Math.min(gx,gy)*.36;g.lineWidth=Math.max(2.5,L*.13);g.lineCap=g.lineJoin='round';
 for(let r=0;r<rows;r++)for(let x=gx/2;x<W;x+=gx){const u=(x-x0)/d,s=1/Math.cosh(u),a=-Math.tanh(u)*L,b=-s*Math.cos(phi)*L,z=s*Math.sin(phi),y=gy*(r+.5),n=Math.hypot(a,b),k=Math.min(n,L*.55);
 g.strokeStyle=g.fillStyle=s>.45?'#15171c':'#fff';
 if(n<L*.3){g.beginPath();g.arc(x,y,L*.3,0,7);g.stroke();if(z>0){g.beginPath();g.arc(x,y,L*.1,0,7);g.fill()}continue}
