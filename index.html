@@ -8,7 +8,7 @@
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#17181c);--ink:light-dark(#15171c,#f1f1ef);--soft:light-dark(#555a66,#b4b8c2);--line:light-dark(#d9dbe0,#3a3d46);--red:#c92f25;--blue:#1d47ad;--link:light-dark(#1d47ad,#9db8ff);--hot:light-dark(#c92f25,#ff8f84)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:55px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"STIX Two Text",Georgia,serif;line-height:1.1;font-weight:600;margin:0}h2{font-size:34px}h3{font-size:22px}
 a{color:var(--link);text-underline-offset:3px}p{margin:0;max-width:66ch}ul,ol{list-style:none;margin:0;padding:0}
@@ -22,13 +22,13 @@ button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var
 </style></head><body>
 
 <style>
-header{padding:14px max(5vw,16px) 30px}nav{display:flex;flex-wrap:wrap;gap:0 22px;margin-bottom:26px}nav a{color:inherit;text-decoration:none;font-size:15px;padding:10px 0}nav a:hover{text-decoration:underline}
+header{padding:36px max(5vw,16px) 30px}nav{position:sticky;top:0;z-index:5;display:flex;gap:5px;overflow-x:auto;scrollbar-width:none;padding:10px max(5vw,16px) 0;padding-inline:max(5vw,16px,calc((100vw - 1180px)/2));background:var(--blue)}nav::-webkit-scrollbar{display:none}nav a{flex:none;color:#fff;text-decoration:none;font-size:15px;font-weight:500;padding:11px 17px;border-radius:9px 9px 0 0;background:#ffffff24}nav a:hover{background:#ffffff47}nav a[aria-current]{background:var(--bg);color:var(--ink)}nav a:focus-visible{outline-color:#fff;outline-offset:-4px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:28px}h1{font-size:clamp(38px,5.4vw,52px);margin-bottom:12px}body{text-align:justify;-webkit-hyphens:auto;hyphens:auto}h1,h2,h3,nav,button,.mail,#links,.dated li>span:first-child{text-align:start;-webkit-hyphens:manual;hyphens:manual}.top img{width:260px;height:312px;object-fit:cover;flex:none}@media(max-width:600px){.top{flex-direction:column-reverse;align-items:start}.top img{width:220px;height:264px}}
 #wire{display:block;width:100%;height:clamp(110px,16vh,150px);background:linear-gradient(90deg,var(--red),var(--blue))}
 .cap{padding:14px max(5vw,16px) 0}.cap .in{display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;justify-content:space-between}.cap p{font-size:15px}
 </style>
+<nav aria-label="Sections"><a href="#home">Home</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#group">Group</a><a href="#teaching">Teaching</a><a href="#talks">Talks</a><a href="#service">Awards and service</a><a href="#contact">Contact</a></nav>
 <header id="home"><div class="in">
-<nav aria-label="Sections"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#group">Group</a><a href="#teaching">Teaching</a><a href="#talks">Talks</a><a href="#service">Awards and service</a><a href="#contact">Contact</a></nav>
 <div class="top"><div><h1>Dr. Sharad Dwivedi</h1>
 <p>Dr. Dwivedi joined the Division of Mathematics, School of Sciences, National Institute of Technology Andhra Pradesh as an Assistant Professor in Nov. 2019. His research mainly focuses on applied mathematics, particularly theoretical, mathematical, and computational aspects of magnetization dynamics in ferromagnetic nano/<wbr>heterostructures. To be precise, his work deals with the domain wall motions, stability, and controllability properties of magnetization dynamics under the generalized framework of the Landau-Lifshitz-Gilbert equation.</p></div>
 <!-- Your photo: save it as photo.jpg in the same folder as this file and it appears here. Until then your GitHub profile picture is shown -->
@@ -108,7 +108,7 @@ header{padding:14px max(5vw,16px) 30px}nav{display:flex;flex-wrap:wrap;gap:0 22p
 <li>Indian Society for Mathematical Modeling and Computer Simulation (ISMMACS), lifetime member</li>
 </ul></div></section>
 
-<style>#contact{background:var(--blue);color:#fff}#contact a{color:#fff}.mail{font:600 clamp(22px,4vw,36px)/1.2 "STIX Two Text",Georgia,serif;overflow-wrap:anywhere}#links{display:flex;flex-wrap:wrap;gap:0 26px;margin-top:26px}#links a{padding:10px 0}footer{margin-top:44px;font-size:15px}</style>
+<style>#contact{background:var(--blue);color:#fff}#contact a{color:#fff}#contact p,footer{text-align:start}.mail{font:600 clamp(22px,4vw,36px)/1.2 "STIX Two Text",Georgia,serif;overflow-wrap:anywhere}#links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}#links a{padding:10px 17px;border:1px solid #ffffff70;border-radius:9px;background:#ffffff1c;font-size:15px;font-weight:500;text-decoration:none}#links a:hover,#links a:focus-visible{background:#fff;color:var(--blue)}footer{margin-top:44px;font-size:15px}</style>
 <section class="band" id="contact"><div class="in"><div class="two"><h2>Contact</h2><div><a class="mail" href="mailto:sharad@nitandhra.ac.in">sharad@nitandhra.ac.in</a>
 <p style="margin-top:16px">Office: #33, SRK Academic Block<br>Division of Mathematics, School of Sciences<br>National Institute of Technology Andhra Pradesh<br>Tadepalligudem - 534 101, INDIA</p>
 <div id="links"></div></div></div>
@@ -207,6 +207,12 @@ const show=i=>{const a=inT(i);document.querySelectorAll('#filt button').forEach(
 $('count').textContent=i<0?`${a.length} journal articles`:`${a.length} of ${pubs.length} journal articles. A paper can sit under more than one topic.`;
 $('pubs').innerHTML=[...new Set(a.map(p=>p[0]))].map(y=>`<div class="y"><h3>${y}</h3><ol>${a.filter(p=>p[0]===y).map(p=>`<li>${p[4]?`<a href="${p[4]}"><b>${p[2]}</b></a>`:`<b>${p[2]}</b>`}<span>${me(p[1])}. ${p[3]}</span></li>`).join('')}</ol></div>`).join('')};
 show(-1);document.addEventListener('click',e=>{const t=e.target.closest('[data-t]');if(t)show(+t.dataset.t)});
+
+/* Tab bar: highlight the section in view */
+const bar=document.querySelector('nav'),tabs=[...bar.children];let on=null;
+const mark=()=>{const end=scrollY>0&&innerHeight+scrollY>=document.documentElement.scrollHeight-4;let t=tabs[0];for(const x of tabs)if(document.querySelector(x.hash).getBoundingClientRect().top<=130)t=x;if(end)t=tabs[tabs.length-1];
+if(t===on)return;if(on)on.removeAttribute('aria-current');on=t;t.setAttribute('aria-current','true');bar.scrollLeft=t.offsetLeft-(bar.clientWidth-t.offsetWidth)/2};
+addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);mark();
 
 /* Nanowire: one-dimensional Walker model of a head-to-head transverse wall (alpha=0.2, k=1, Walker field 0.1) */
 const cv2=$('wire'),g=cv2.getContext('2d'),al=.2;let W=0,H=0,X=.36,phi=.15,h=.06,last=0;
