@@ -43,7 +43,7 @@ header{padding:14px max(5vw,16px) 30px}nav{display:flex;flex-wrap:wrap;gap:0 22p
 <div id="themes"></div></div></div></section>
 
 <section class="band rule" id="publications"><div class="in">
-<style>#pubs .y{display:grid;grid-template-columns:90px minmax(0,1fr);gap:24px;border-top:1px solid var(--line);padding:22px 0}#pubs h3{color:var(--hot);font-size:26px}#pubs li{margin-bottom:18px}#pubs li:last-child{margin:0}#pubs b{font-weight:600}#pubs a{color:inherit;text-decoration-color:var(--hot)}#pubs span{display:block;font-size:15px;color:var(--soft)}#filt{margin:20px 0 26px}@media(max-width:560px){#pubs .y{grid-template-columns:minmax(0,1fr);gap:10px}}</style>
+<style>#pubs .y{display:grid;grid-template-columns:90px minmax(0,1fr);gap:24px;border-top:1px solid var(--line);padding:22px 0}#pubs h3{color:var(--hot);font-size:26px}#pubs ol{list-style:decimal;padding-left:2em}#pubs li{margin-bottom:18px;padding-left:4px}#pubs li::marker{color:var(--soft)}#pubs li:last-child{margin:0}#pubs b{font-weight:600}#pubs a{color:inherit;text-decoration-color:var(--hot)}#pubs span{display:block;font-size:15px;color:var(--soft)}#filt{margin:20px 0 26px}@media(max-width:560px){#pubs .y{grid-template-columns:minmax(0,1fr);gap:10px}}</style>
 <h2>Publications</h2><div class="row" id="filt" role="group" aria-label="Filter by topic"></div><p class="soft" id="count" aria-live="polite" style="margin-bottom:14px"></p><div id="pubs"></div>
 <div class="two rule" style="padding-top:34px;margin-top:12px"><h3>Book chapters and proceedings</h3><ul class="list" id="chap"></ul>
 <h3>Theses</h3><ul class="list"><li><b>Mathematical study on nonlinear magnetization dynamics in ferromagnetic nanostructures.</b> <span class="soft">Ph.D., IIT Madras, 2016</span></li><li><b>Bifurcations in dynamical systems.</b> <span class="soft">M.Sc., IIT Madras, 2010</span></li></ul></div>
@@ -174,7 +174,7 @@ $('themes').innerHTML=themes.map((t,i)=>`<div><h3>${t[0]}</h3><p>${t[1]}</p><a h
 $('filt').innerHTML=[['All'],...themes].map((t,i)=>`<button data-t="${i-1}">${t[0]}</button>`).join('');
 const show=i=>{const a=inT(i);document.querySelectorAll('#filt button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.t===i));
 $('count').textContent=i<0?`${a.length} journal articles`:`${a.length} of ${pubs.length} journal articles. A paper can sit under more than one topic.`;
-$('pubs').innerHTML=[...new Set(a.map(p=>p[0]))].map(y=>`<div class="y"><h3>${y}</h3><ul>${a.filter(p=>p[0]===y).map(p=>`<li>${p[4]?`<a href="${p[4]}"><b>${p[2]}</b></a>`:`<b>${p[2]}</b>`}<span>${me(p[1])}. ${p[3]}</span></li>`).join('')}</ul></div>`).join('')};
+$('pubs').innerHTML=[...new Set(a.map(p=>p[0]))].map(y=>`<div class="y"><h3>${y}</h3><ol>${a.filter(p=>p[0]===y).map(p=>`<li>${p[4]?`<a href="${p[4]}"><b>${p[2]}</b></a>`:`<b>${p[2]}</b>`}<span>${me(p[1])}. ${p[3]}</span></li>`).join('')}</ol></div>`).join('')};
 show(-1);document.addEventListener('click',e=>{const t=e.target.closest('[data-t]');if(t)show(+t.dataset.t)});
 
 /* Nanowire: one-dimensional Walker model of a head-to-head transverse wall (alpha=0.2, k=1, Walker field 0.1) */
