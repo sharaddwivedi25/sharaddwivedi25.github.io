@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Sharad Dwivedi</title>
+<meta name="claude:search" content="Personal academic website of a mathematics professor working on magnetization dynamics. Opens on an animated magnetic nanowire in red and blue, then lists research themes, publications that can be filtered by topic, projects, students, teaching, talks, awards and contact links. Also: faculty homepage, researcher profile, online CV.">
+<meta name="description" content="Dr. Sharad Dwivedi, Assistant Professor of Mathematics, NIT Andhra Pradesh. Magnetization dynamics in ferromagnetic nanostructures.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=STIX+Two+Text:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17181c);--ink:light-dark(#15171c,#f1f1ef);--soft:light-dark(#555a66,#b4b8c2);--line:light-dark(#d9dbe0,#3a3d46);--red:#c92f25;--blue:#1d47ad;--link:light-dark(#1d47ad,#9db8ff);--hot:light-dark(#c92f25,#ff8f84)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"STIX Two Text",Georgia,serif;line-height:1.1;font-weight:600;margin:0}h2{font-size:34px}h3{font-size:22px}
+a{color:var(--link);text-underline-offset:3px}p{margin:0;max-width:66ch}ul,ol{list-style:none;margin:0;padding:0}
+.band{padding:clamp(36px,5vw,68px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:28px 48px}.rule{border-top:1px solid var(--line)}
+button{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border:1px solid var(--soft);background:none;color:inherit;border-radius:3px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.soft{color:var(--soft)}.row{display:flex;flex-wrap:wrap;gap:8px}.list li{padding:13px 0;border-top:1px solid var(--line)}.list li:first-child{border:0;padding-top:0}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{padding:14px max(5vw,16px) 30px}nav{display:flex;flex-wrap:wrap;gap:0 22px;margin-bottom:26px}nav a{color:inherit;text-decoration:none;font-size:15px;padding:10px 0}nav a:hover{text-decoration:underline}
+.top{display:flex;justify-content:space-between;align-items:end;gap:28px}h1{font-size:clamp(38px,5.4vw,52px);margin-bottom:12px}.top img{width:150px;height:180px;object-fit:cover;flex:none}
+#wire{display:block;width:100%;height:clamp(230px,40vh,400px);background:linear-gradient(90deg,var(--red),var(--blue))}
+.cap{padding:14px max(5vw,16px) 0}.cap .in{display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;justify-content:space-between}.cap p{font-size:15px}
+</style>
+<header id="home"><div class="in">
+<nav aria-label="Sections"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#group">Group</a><a href="#teaching">Teaching</a><a href="#talks">Talks</a><a href="#service">Awards and service</a><a href="#contact">Contact</a></nav>
+<div class="top"><div><h1>Dr. Sharad Dwivedi</h1>
+<p>Assistant Professor of Mathematics at the National Institute of Technology Andhra Pradesh. I study how magnetization moves in ferromagnetic nanostructures, using differential equations and applied mathematics.</p></div>
+<!-- Your photo: save it as photo.jpg in the same folder as this file and it appears here -->
+<img src="photo.jpg" alt="Portrait of Sharad Dwivedi" onerror="this.remove()"></div></div></header>
+<canvas id="wire" role="img" aria-label="A magnetic nanowire: arrows point right in the red domain and left in the blue domain, turning over in the domain wall between them"></canvas>
+<div class="cap"><div class="in"><p id="say" class="soft" aria-live="polite"></p>
+<div class="row" id="field" role="group" aria-label="Applied magnetic field"><button data-h="0" aria-pressed="false">No field</button><button data-h=".06" aria-pressed="true">Weak field</button><button data-h=".25" aria-pressed="false">Strong field</button></div></div></div>
+
+<section class="band" id="research"><div class="in two"><div><h2>Research</h2></div><div>
+<p>My work centres on the Landau–Lifshitz–Gilbert equation: the stability and controllability of its solutions, and the motion of domain walls in multilayers and networks of nanostructures.</p>
+<style>#themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 40px;margin-top:34px}#themes p{margin:8px 0 4px}#themes a{display:inline-block;padding:8px 0}@media(max-width:560px){#themes{grid-template-columns:minmax(0,1fr)}}</style>
+<div id="themes"></div></div></div></section>
+
+<section class="band rule" id="publications"><div class="in">
+<style>#pubs .y{display:grid;grid-template-columns:90px minmax(0,1fr);gap:24px;border-top:1px solid var(--line);padding:22px 0}#pubs h3{color:var(--hot);font-size:26px}#pubs li{margin-bottom:18px}#pubs li:last-child{margin:0}#pubs b{font-weight:600}#pubs a{color:inherit;text-decoration-color:var(--hot)}#pubs span{display:block;font-size:15px;color:var(--soft)}#filt{margin:20px 0 26px}@media(max-width:560px){#pubs .y{grid-template-columns:minmax(0,1fr);gap:10px}}</style>
+<h2>Publications</h2><div class="row" id="filt" role="group" aria-label="Filter by topic"></div><p class="soft" id="count" aria-live="polite" style="margin-bottom:14px"></p><div id="pubs"></div>
+<div class="two rule" style="padding-top:34px;margin-top:12px"><h3>Book chapters and proceedings</h3><ul class="list" id="chap"></ul>
+<h3>Theses</h3><ul class="list"><li><b>Mathematical study on nonlinear magnetization dynamics in ferromagnetic nanostructures.</b> <span class="soft">Ph.D., IIT Madras, 2016</span></li><li><b>Bifurcations in dynamical systems.</b> <span class="soft">M.Sc., IIT Madras, 2010</span></li></ul></div>
+</div></section>
+
+<style>#group{background:var(--red);color:#fff}#group a{color:#fff}#group li{border-color:#ffffff55}#group .soft{color:#fff}#group .two+.two{margin-top:40px}</style>
+<section class="band" id="group"><div class="in">
+<div class="two"><h2>Group</h2><div class="two" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))">
+<div><h3 style="margin-bottom:16px">Ph.D. graduates</h3><ul class="list"><li><b>Dr. Sumit Maity</b><br>Researcher, NANO Lab, VSB – Technical University of Ostrava, Czech Republic</li><li><b>Dr. Ambalika Halder</b><br>Postdoctoral fellow, RIKEN, Japan</li><li><b>Dr. Sarabindu Dolui</b><br>Assistant Professor, DSU Bangalore</li></ul></div>
+<div><h3 style="margin-bottom:16px">Current Ph.D. students</h3><ul class="list"><li>Harichandan Nayak</li><li>Kavitha Gunta</li><li>Ronaki Ramya</li><li>Suprakash Pal</li><li>Subrajit Panda</li></ul></div></div></div>
+<div class="two"><h2>Funded projects</h2><ul class="list"><li><b>Investigation of ultrafast magnetization dynamics in a network of ferromagnetic nanostructures</b><br>SERB Core Research Grant, ₹20,01,307, completed</li><li><b>Investigation of domain wall motion in bilayer piezoelectric magnetostrictive nanostructures</b><br>NIT Andhra Pradesh SEED grant, ₹3,65,000, completed</li></ul></div>
+</div></section>
+
+<section class="band" id="teaching"><div class="in two"><h2>Teaching</h2><ul class="list">
+<li><b>NIT Andhra Pradesh</b><br>MA101, MA151, MA201, MA205, MA252, MA491, MA1031, MA2071, 20PMA903, 20PMA907</li>
+<li><b>SRM IST, Chennai</b><br>Calculus and Linear Algebra; Advanced Calculus and Complex Analysis; Linear Algebra (M.Sc.)</li>
+<li><b>RGUKT IIIT Nuzvid</b><br>Mathematics I and II</li></ul>
+<h2>Career and education</h2><ul class="list dated" id="cv"></ul></div></section>
+<style>.dated li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 20px}.dated li>span:first-child{color:var(--soft)}@media(max-width:560px){.dated li{grid-template-columns:minmax(0,1fr)}}</style>
+
+<section class="band rule" id="talks"><div class="in two"><h2>Talks and conferences</h2><ul class="list dated" id="talk"></ul></div></section>
+
+<section class="band rule" id="service"><div class="in two"><h2>Awards</h2><ul class="list dated" id="award"></ul>
+<h2>Service</h2><ul class="list dated" id="serv"></ul>
+<h2>Memberships</h2><p>American Mathematical Society and Society for Industrial and Applied Mathematics. Life member of the Indian Mathematical Society, the Ramanujan Mathematical Society, and the Indian Society for Mathematical Modelling and Computer Simulation.</p></div></section>
+
+<style>#contact{background:var(--blue);color:#fff}#contact a{color:#fff}.mail{font:600 clamp(22px,4vw,36px)/1.2 "STIX Two Text",Georgia,serif;overflow-wrap:anywhere}#links{display:flex;flex-wrap:wrap;gap:0 26px;margin-top:26px}#links a{padding:10px 0}footer{margin-top:44px;font-size:15px}</style>
+<section class="band" id="contact"><div class="in"><div class="two"><h2>Contact</h2><div><a class="mail" href="mailto:sharad@nitandhra.ac.in">sharad@nitandhra.ac.in</a>
+<p style="margin-top:16px">Department of Mathematics, School of Sciences<br>National Institute of Technology Andhra Pradesh</p>
+<div id="links"></div></div></div>
+<footer>Sharad Dwivedi. <a href="https://nitandhra.ac.in/dept/sos/20171">Official NIT Andhra Pradesh page</a></footer></div></section>
+
+<script>{
+const $=i=>document.getElementById(i),D='https://doi.org/';
+/* ===== EDIT YOUR CONTENT HERE =====
+   To add a paper, copy one line: [year, authors, title, journal details, link or ''] */
+const pubs=[
+[2026,'M. Sharma, S. Dwivedi, S. Singh','Analytical and numerical study of fractional logistic equation with variable kernel in the Caputo sense','Mathematical Methods in the Applied Sciences',''],
+[2026,'A. Halder, S. Dwivedi, S. Dubey','Curved domain wall dynamics in hexagonal magnetostrictive materials: effects of oscillatory magnetic field, dry friction, and inertial damping','Mechanics of Advanced Materials and Structures, accepted',''],
+[2026,'A. Halder, S. Dwivedi, S. Dubey','Dynamics of curved domain walls in hexagonal magnetostrictive materials with nonlinear dissipation and Rashba effects','International Journal of Engineering Science, 220, 104461',''],
+[2026,'A. Halder, S. Dolui, S. Dwivedi, S. Dubey','Tuning curved domain wall dynamics in bilayer nanostructures using dry-friction dissipation, spin-orbit torque, and inertial effects','Zeitschrift für angewandte Mathematik und Physik, 77(1), 31',''],
+[2025,'S. Dolui, A. Halder, S. Kurumaddali, S. Dwivedi','Impact of inertial and nonlinear damping effects on the strain-induced domain wall motion in bilayer composite structure','International Journal of Engineering Science, 215, 104320',D+'10.1016/j.ijengsci.2025.104320'],
+[2025,'S. Maity, A. Halder, S. Dwivedi','Voltage-controlled motion of transverse domain walls in cubic magnetostrictive materials under transverse magnetic field','Journal of Magnetism and Magnetic Materials, 173212',D+'10.1016/j.jmmm.2025.173212'],
+[2025,'S. Maity, S. Dwivedi','Dynamics of strain-mediated magnetic transverse domain walls in bilayer heterostructure under transverse magnetic field','Acta Mechanica Sinica, 42(6), 424786',''],
+[2024,'S. Maity, S. Dwivedi','Impact of nonlinear viscous damping on strain-mediated domain wall propagation in hexagonal magnetostrictive materials','Journal of Applied Mechanics, 92(4)',''],
+[2024,'A. Halder, S. Dolui, S. Dwivedi','Dynamics of transverse domain wall in bilayer ferromagnetic-heavy metal nanostructures: interplay of spin-orbit torque, dry-friction dissipation, and the interfacial Dzyaloshinskii-Moriya interaction','Mechanics of Advanced Materials and Structures, 1–15',''],
+[2024,'A. Halder, S. Maity, S. Dwivedi','Tuning planar transverse domain wall dynamics in bilayer nanostructures using transverse magnetic fields, Rashba, and spin-Hall effects','Physica Scripta, 100(1), 015254',D+'10.1088/1402-4896/ad9c2e'],
+[2024,'S. Dolui, S. Dwivedi','Tuning domain wall dynamics in a notched ferromagnetic nanostrip with Rashba effect','Chaos, 34(12). Featured Article',D+'10.1063/5.0231491'],
+[2024,'S. Dolui, A. Halder, S. Dwivedi','Ultrafast domain wall motion in hexagonal magnetostrictive materials: role of inertial damping, magnetostriction, and dry-friction dissipation','Acta Mechanica, 1–19','https://link.springer.com/article/10.1007/s00707-024-04069-9'],
+[2024,'S. Dolui, S. Maity, S. Dwivedi, G. Consolo','Depinning of domain walls in a notched ferromagnetic nanostrip: role of inertial and nonlinear damping effects','Physica Scripta, 99(9), 095237',D+'10.1088/1402-4896/ad6cae'],
+[2024,'S. Dolui, S. Maity, S. Dwivedi','Strain-induced ultrafast magnetization dynamics in cubic magnetostrictive materials with inertial and nonlinear dissipative effects','Zeitschrift für angewandte Mathematik und Physik, 75, 149','https://link.springer.com/article/10.1007/s00033-024-02289-6'],
+[2024,'A. Halder, S. Maity, S. Dwivedi','Strain-controlled dynamics of transverse domain walls in hybrid piezoelectric-magnetostrictive heterostructures: an asymptotic approach','Zeitschrift für Angewandte Mathematik und Mechanik, e202300783','https://onlinelibrary.wiley.com/doi/10.1002/zamm.202300783'],
+[2024,'S. Maity, S. Dolui, S. Dwivedi','Strain-induced fast domain wall motion in hybrid piezoelectric-magnetostrictive structures with Rashba and nonlinear dissipative effects','Acta Mechanica Sinica, 40(9), 423613',D+'10.1007/s10409-024-23613-x'],
+[2023,'S. Maity, A. Halder, S. Dwivedi','Role of nonlinear viscous dissipation on the magnetic domain wall motion in multiferroic heterostructures','Mechanics of Advanced Materials and Structures, 1–17',D+'10.1080/15376494.2023.2283787'],
+[2023,'C. K. Shahu, S. Dwivedi, S. Dubey','Dynamics of curved domain walls in hard ferromagnets with nonlinear dissipative and inertial effects','Physica D: Nonlinear Phenomena, 133737','https://www.sciencedirect.com/science/article/pii/S016727892300091X'],
+[2023,'S. Maity, S. Dolui, S. Dwivedi, G. Consolo','Domain wall dynamics in cubic magnetostrictive materials subject to Rashba effect and nonlinear dissipation','Zeitschrift für angewandte Mathematik und Physik, 74, 23','https://link.springer.com/article/10.1007/s00033-022-01911-9'],
+[2022,'C. K. Shahu, S. Dubey, S. Dwivedi','Domain wall motion in multiferroic nanostructures under the influence of spin-orbit torque and nonlinear dissipative effect','Mechanics of Advanced Materials and Structures, 30(24), 5047–5057',D+'10.1080/15376494.2022.2111731'],
+[2022,'C. K. Shahu, S. Dwivedi, S. Dubey','Curved domain walls in the ferromagnetic nanostructures with Rashba and nonlinear dissipative effects','Applied Mathematics and Computation, 420, 126894','https://www.sciencedirect.com/science/article/abs/pii/S0096300321009772'],
+[2020,'S. Dwivedi, Y. P. Singh, G. Consolo','On the statics and dynamics of transverse domain walls in bilayer piezoelectric-magnetostrictive nanostructures','Applied Mathematical Modelling, 83, 13–29',''],
+[2020,'S. Dwivedi, S. Dubey, Y. P. Singh','On the statics of transverse domain walls in ferromagnetic nanostrips','Iranian Journal of Science and Technology, Transactions A, 44(3), 717–724',D+'10.1007/s40995-020-00858-8'],
+[2019,'S. Dwivedi, S. Dubey','Field-driven magnetization reversal in a three-dimensional network of ferromagnetic ellipsoidal samples','Rendiconti del Circolo Matematico di Palermo Series 2, 1–23',''],
+[2019,'S. Dwivedi, S. Dubey','On the stability of static domain wall profiles in ferromagnetic thin film','Research in the Mathematical Sciences, 6(1), 2',''],
+[2019,'S. Dubey, S. Dwivedi','On controllability of a two-dimensional network of ferromagnetic ellipsoidal samples','Differential Equations and Dynamical Systems, 27(1–3), 277–297',''],
+[2017,'S. Dwivedi, S. Dubey','On the stability of steady-states of a two-dimensional system of ferromagnetic nanowires','Journal of Applied Analysis, 23(2), 89–100',''],
+[2017,'S. Dwivedi, S. Dubey','On dynamics of current-induced static wall profiles in ferromagnetic nanowires governed by the Rashba field','International Journal of Applied and Computational Mathematics, 3(1), 27–42',''],
+[2017,'S. Dwivedi, S. Dubey','On the evolution of transverse domain walls in biaxial magnetic nanowires','Materials Today: Proceedings, 4(9), 10555–10559',''],
+[2015,'S. Dwivedi, S. Dubey','Field-driven motion of ferrofluids in ferromagnetic nanowire under the influence of inertial effects','Procedia Engineering, 127, 3–9','']];
+/* Themes: name, description, words in a paper's title that place it here */
+const themes=[
+['Strain-driven walls','Moving domain walls in magnetostrictive layers through the strain of a coupled piezoelectric actuator.',/strain|magnetostrictive|multiferroic|voltage/i],
+['Rashba and spin-orbit effects','How Rashba fields, spin-Hall currents and spin-orbit torque change the way walls move.',/rashba|spin-/i],
+['Damping and inertia','Dry friction, nonlinear viscous dissipation and inertial damping in extended Landau–Lifshitz–Gilbert models.',/damping|dissipat|inertia|friction/i],
+['Stability and control','Stability of static walls and steady states, and control of magnetization in networks of nanostructures.',/stability|controllab|network|statics/i]];
+const chap=[
+['S. Dolui, S. Dwivedi','Strain-controlled magnetic domain wall motion in multiferroic devices induced by current and traveling wave magnetic field','Central West Publishing, Australia, 2023'],
+['S. Dwivedi','On the dynamics of transverse domain walls in ferromagnetic heterostructures with nonlinear dissipative effects','Springer Proceedings in Mathematics & Statistics, 308, 2020'],
+['S. Dwivedi','Field-driven motion of ferrofluids in biaxial magnetic nanowire with inertial effects','Numerical Heat Transfer and Fluid Flow, Springer, 481–487, 2019'],
+['S. Dwivedi','On the dynamics of transverse domain walls in biaxial magnetic nanostrips with crystallographic defects','AIP Conference Proceedings 1975, 030028, 2018'],
+['S. Dwivedi, S. Dubey','On stability of steady-states for a two-dimensional network model of ferromagnetic nanowires','Mathematical Analysis and its Applications, Springer India, 405–416, 2015']];
+const cv=[['2019 to present','Assistant Professor, NIT Andhra Pradesh'],['2016 to 2019','Research Assistant Professor, SRM IST, Chennai'],['2011 to 2016','Ph.D., IIT Madras'],['2010 to 2011','Lecturer, RGUKT IIIT Nuzvid'],['2008 to 2010','M.Sc., IIT Madras'],['2005 to 2008','B.Sc., C.S.J.M. University, Kanpur']];
+const talk=[['July 2026','RAAM-2026, IIT Hyderabad (invited)'],['December 2025','ISMMACS / ICDE, DAU Gandhinagar (invited)'],['January 2025','NCMTA2025, SRM IST Chennai (invited)'],['March 2024','GAMM 2024, Magdeburg, Germany'],['January 2024','ICMTA2024, SRM IST Chennai (invited)'],['November 2020','Faculty development programme on PDEs, NIT Andhra Pradesh, online (invited)'],['July 2018','ICMMSC-2018, IIT Indore'],['July 2018','12th AIMS Conference, Taipei, Taiwan'],['January 2018','NHTFF18, NIT Warangal'],['March 2016','ICEMS-2016, Jaipur National University'],['November 2015','ICCHMT-2015, NIT Warangal'],['July 2015','SIAM CT15, Paris, France'],['December 2014','ICRTMAA-2014, IIT Roorkee'],['July 2014','10th AIMS Conference, Madrid, Spain'],['March 2014','CDSA-2014, Indian Statistical Institute, Kolkata (abstract)']];
+const award=[['2023','Best Paper Award, Perspectives in Nonlinear Dynamics, IIT Madras (with Sarabindu Dolui)'],['2019','Gold Medal, Research Day, SRM IST Chennai'],['2018','Best Paper Award, ICMMSC-2018, IIT Indore'],['2018','Open Arms Grant to attend ICM 2018, Rio de Janeiro'],['2018','DST International Travel Support, 12th AIMS Conference, Taipei'],['2015','Best Paper Award, ICCHMT-2015, NIT Warangal'],['2015','IITMAA travel grant, SIAM CT15, Paris'],['2014','IIT Madras travel grant, 10th AIMS Conference, Madrid']];
+const serv=[['2024 to present','Divisional Head, School of Sciences (Mathematics)'],['2025 to present','Warden, Manjeera Hall of Residence'],['2021 to present','Warden, Purna Hall of Residence'],['2020 to 2024','Coordinator, B.Tech. first year (Physics Cycle)'],['2022 to 2023','Coordinator, Institution’s Innovation Council (IIC-5)'],['2021 to 2022','Member, Institution’s Innovation Council (IIC-4)'],['2020 to 2021','Member, CRIIC']];
+const links=[['Google Scholar','https://scholar.google.co.in/citations?user=Zf8aPF4AAAAJ&hl=en'],['ORCID','https://orcid.org/0000-0003-1846-7496'],['Scopus','https://www.scopus.com/authid/detail.uri?authorId=57014443700'],['Web of Science','https://www.webofscience.com/wos/author/record/D-9493-2019'],['MathSciNet','https://mathscinet.ams.org/mathscinet/MRAuthorID/1147139'],['ResearchGate','https://www.researchgate.net/profile/Sharad-Dwivedi'],['ScholarGPS','https://scholargps.com/scholars/40466158301569/sharad-dwivedi'],['LinkedIn','https://www.linkedin.com/in/sharad-dwivedi-92770b51']];
+/* ===== END OF CONTENT ===== */
+const me=s=>s.replace('S. Dwivedi','<b>S. Dwivedi</b>'),dated=(i,a)=>$(i).innerHTML=a.map(r=>`<li><span>${r[0]}</span><span>${r[1]}</span></li>`).join('');
+dated('cv',cv);dated('talk',talk);dated('award',award);dated('serv',serv);
+$('links').innerHTML=links.map(l=>`<a href="${l[1]}">${l[0]}</a>`).join('');
+$('chap').innerHTML=chap.map(c=>`<li><b>${c[1]}</b><br><span class="soft">${me(c[0])}. ${c[2]}</span></li>`).join('');
+const inT=i=>i<0?pubs:pubs.filter(p=>themes[i][2].test(p[2]));
+$('themes').innerHTML=themes.map((t,i)=>`<div><h3>${t[0]}</h3><p>${t[1]}</p><a href="#publications" data-t="${i}">${inT(i).length} papers</a></div>`).join('');
+$('filt').innerHTML=[['All'],...themes].map((t,i)=>`<button data-t="${i-1}">${t[0]}</button>`).join('');
+const show=i=>{const a=inT(i);document.querySelectorAll('#filt button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.t===i));
+$('count').textContent=i<0?`${a.length} journal articles`:`${a.length} of ${pubs.length} journal articles. A paper can sit under more than one topic.`;
+$('pubs').innerHTML=[...new Set(a.map(p=>p[0]))].map(y=>`<div class="y"><h3>${y}</h3><ul>${a.filter(p=>p[0]===y).map(p=>`<li>${p[4]?`<a href="${p[4]}"><b>${p[2]}</b></a>`:`<b>${p[2]}</b>`}<span>${me(p[1])}. ${p[3]}</span></li>`).join('')}</ul></div>`).join('')};
+show(-1);document.addEventListener('click',e=>{const t=e.target.closest('[data-t]');if(t)show(+t.dataset.t)});
+
+/* Nanowire: one-dimensional Walker model of a head-to-head transverse wall (alpha=0.2, k=1, Walker field 0.1) */
+const cv2=$('wire'),g=cv2.getContext('2d'),al=.2;let W=0,H=0,X=.36,phi=.15,h=.06,last=0;
+const say={0:'With no applied field the domain wall sits still. Arrows show the magnetization on each side.','.06':'A weak field pushes the wall along the wire at a steady speed. The field reverses near each end.','.25':'Above the Walker field the wall spins as it goes, moves back and forth, and is slower on average.'};
+const mix=(a,b,t)=>a.map((v,i)=>Math.round(v+(b[i]-v)*t)),R=[201,47,37],B=[29,71,173],Y=[255,205,60];
+const draw=()=>{const d=Math.max(26,W*.045),x0=X*W,st=4;
+for(let x=0;x<W;x+=st){const u=(x-x0)/d,m=-Math.tanh(u),s=1/Math.cosh(u);g.fillStyle=`rgb(${mix(mix(B,R,(m+1)/2),Y,s*s*.85)})`;g.fillRect(x,0,st+1,H)}
+const rows=5,gy=H/rows,gx=W/Math.max(9,Math.round(W/62)),L=Math.min(gx,gy)*.36;g.lineWidth=Math.max(2.5,L*.13);g.lineCap=g.lineJoin='round';
+for(let r=0;r<rows;r++)for(let x=gx/2;x<W;x+=gx){const u=(x-x0)/d,s=1/Math.cosh(u),a=-Math.tanh(u)*L,b=-s*Math.cos(phi)*L,z=s*Math.sin(phi),y=gy*(r+.5),n=Math.hypot(a,b),k=Math.min(n,L*.55);
+g.strokeStyle=g.fillStyle=s>.45?'#15171c':'#fff';
+if(n<L*.3){g.beginPath();g.arc(x,y,L*.3,0,7);g.stroke();if(z>0){g.beginPath();g.arc(x,y,L*.1,0,7);g.fill()}continue}
+const c=a/n,q=b/n;g.beginPath();g.moveTo(x-a,y-b);g.lineTo(x+a,y+b);g.moveTo(x+a-k*(c*.8-q*.6),y+b-k*(q*.8+c*.6));g.lineTo(x+a,y+b);g.lineTo(x+a-k*(c*.8+q*.6),y+b-k*(q*.8-c*.6));g.stroke()}};
+const fit=()=>{const p=Math.min(2,devicePixelRatio||1);W=cv2.clientWidth;H=cv2.clientHeight;cv2.width=W*p;cv2.height=H*p;g.setTransform(p,0,0,p,0,0);draw()};
+const sizeWatch=new ResizeObserver(fit);sizeWatch.observe(cv2);
+const still=matchMedia('(prefers-reduced-motion:reduce)');
+const tick=t=>{const dt=Math.min(.05,(t-last)/1000)*6/8;last=t;if(W&&!still.matches&&cv2.getBoundingClientRect().bottom>0){const d=Math.max(26,W*.045)/W;
+for(let i=0;i<8;i++){const s=Math.sin(2*phi)/2,n=1+al*al;phi+=dt*(h-al*s)/n;X+=dt*d*(al*h+s)/n}
+if(X>.82)h=-Math.abs(h);if(X<.18)h=Math.abs(h);draw()}requestAnimationFrame(tick)};requestAnimationFrame(tick);
+$('say').textContent=say['.06'];
+$('field').onclick=e=>{const b=e.target.closest('button');if(!b)return;h=(h<0?-1:1)*b.dataset.h;$('say').textContent=say[b.dataset.h];for(const o of $('field').children)o.setAttribute('aria-pressed',o===b)};
+}</script></body></html>
